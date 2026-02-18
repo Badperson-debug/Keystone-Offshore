@@ -28,13 +28,13 @@ import {
 const OPEN_POSITIONS = [
   { title: "Senior FPSO Engineer", location: "Houston, TX", type: "Full-time", department: "Engineering" },
   { title: "Naval Architect", location: "Singapore", type: "Full-time", department: "Engineering" },
-  { title: "HSE Manager", location: "Lagos, Nigeria", type: "Full-time", department: "Safety" },
+  { title: "HSE Manager", location: "Houston, TX", type: "Full-time", department: "Safety" },
   { title: "Digital Transformation Lead", location: "San Francisco, CA", type: "Full-time", department: "Digital" },
-  { title: "Structural Engineer", location: "London, UK", type: "Full-time", department: "Engineering" },
+  { title: "Structural Engineer", location: "Singapore", type: "Full-time", department: "Engineering" },
   { title: "Project Manager, Offshore Wind", location: "San Francisco, CA", type: "Full-time", department: "Projects" },
   { title: "Marine Operations Superintendent", location: "Rio de Janeiro, Brazil", type: "Full-time", department: "Operations" },
   { title: "Data Scientist, Predictive Maintenance", location: "Houston, TX", type: "Full-time", department: "Digital" },
-  { title: "Environmental Compliance Specialist", location: "Perth, Australia", type: "Full-time", department: "Sustainability" },
+  { title: "Environmental Compliance Specialist", location: "San Francisco, CA", type: "Full-time", department: "Sustainability" },
   { title: "Procurement Manager", location: "Singapore", type: "Full-time", department: "Procurement" },
 ];
 

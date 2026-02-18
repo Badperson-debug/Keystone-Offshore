@@ -109,6 +109,10 @@ export default function Contact() {
                       <a href={`mailto:${COMPANY.email}`} className="text-white/50 text-sm hover:text-white transition-colors" data-testid="link-contact-email">
                         {COMPANY.email}
                       </a>
+                      <br />
+                      <a href={`mailto:${COMPANY.ceoEmail}`} className="text-white/50 text-sm hover:text-white transition-colors" data-testid="link-contact-ceo-email">
+                        {COMPANY.ceoEmail}
+                      </a>
                     </div>
                   </div>
                   <div className="flex gap-4">

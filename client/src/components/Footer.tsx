@@ -1,6 +1,6 @@
 import { Link } from "wouter";
 import { COMPANY, NAV_ITEMS } from "@/lib/constants";
-import { Phone, Mail, MapPin, Linkedin, Twitter, Youtube, ArrowRight, Globe, Anchor } from "lucide-react";
+import { Phone, Mail, MapPin, Youtube, ArrowRight, Globe, Anchor } from "lucide-react";
 
 export default function Footer() {
   return (
@@ -11,7 +11,7 @@ export default function Footer() {
             <div>
               <Globe className="w-6 h-6 text-cyan-400 mx-auto mb-3" />
               <h4 className="text-white font-semibold text-sm mb-1">Global Operations</h4>
-              <p className="text-xs leading-relaxed">Operating across 12 countries with regional offices in Houston, London, Singapore, Lagos, Rio de Janeiro, and Perth.</p>
+              <p className="text-xs leading-relaxed">Operating across 12 countries with regional offices in Houston, Singapore, and Rio de Janeiro.</p>
             </div>
             <div>
               <Anchor className="w-6 h-6 text-cyan-400 mx-auto mb-3" />
@@ -31,7 +31,7 @@ export default function Footer() {
         <div className="py-16 grid grid-cols-1 md:grid-cols-2 lg:grid-cols-6 gap-10">
           <div className="lg:col-span-2">
             <div className="mb-5">
-              <img src="/images/keystone-logo.png" alt="Keystone Offshore Inc" className="h-16 w-auto object-contain" />
+              <img src="/images/keystone-logo-new.png" alt="Keystone Offshore Inc" className="h-16 w-auto object-contain" />
             </div>
             <p className="text-sm leading-relaxed mb-4 max-w-sm">
               The world's deepwater ocean-infrastructure leader. Delivering sustainable offshore solutions that power the global energy transition.
@@ -48,18 +48,16 @@ export default function Footer() {
                 <Mail className="w-4 h-4 text-cyan-400/70" />
                 {COMPANY.email}
               </a>
+              <a href={`mailto:${COMPANY.ceoEmail}`} className="flex items-center gap-2 hover:text-white transition-colors" data-testid="link-ceo-email-footer">
+                <Mail className="w-4 h-4 text-cyan-400/70" />
+                {COMPANY.ceoEmail}
+              </a>
               <div className="flex items-center gap-2">
                 <MapPin className="w-4 h-4 text-cyan-400/70 flex-shrink-0" />
                 {COMPANY.fullAddress}
               </div>
             </div>
             <div className="flex items-center gap-3">
-              <a href="#" className="w-9 h-9 rounded-md bg-white/5 border border-white/10 flex items-center justify-center hover:bg-white/10 transition-colors" data-testid="link-linkedin-footer">
-                <Linkedin className="w-4 h-4" />
-              </a>
-              <a href="#" className="w-9 h-9 rounded-md bg-white/5 border border-white/10 flex items-center justify-center hover:bg-white/10 transition-colors" data-testid="link-twitter-footer">
-                <Twitter className="w-4 h-4" />
-              </a>
               <a href="#" className="w-9 h-9 rounded-md bg-white/5 border border-white/10 flex items-center justify-center hover:bg-white/10 transition-colors" data-testid="link-youtube-footer">
                 <Youtube className="w-4 h-4" />
               </a>
@@ -119,11 +117,8 @@ export default function Footer() {
               <h4 className="text-white font-semibold text-sm mb-3">Regional Offices</h4>
               <div className="grid grid-cols-2 gap-2 text-xs">
                 <span>Houston, TX, USA</span>
-                <span>London, United Kingdom</span>
                 <span>Singapore</span>
-                <span>Lagos, Nigeria</span>
                 <span>Rio de Janeiro, Brazil</span>
-                <span>Perth, Australia</span>
               </div>
             </div>
             <div>

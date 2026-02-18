@@ -63,11 +63,8 @@ const LEADER_BIOS: Record<string, string> = {
 
 const GLOBAL_OFFICES = [
   { city: "Houston", country: "United States", role: "Americas Headquarters & Engineering Hub", icon: Building2 },
-  { city: "London", country: "United Kingdom", role: "Europe, Middle East & Africa Operations", icon: Globe },
   { city: "Singapore", country: "Singapore", role: "Asia-Pacific Hub & Fabrication Center", icon: Anchor },
-  { city: "Lagos", country: "Nigeria", role: "West Africa Operations & Local Content", icon: MapPin },
   { city: "Rio de Janeiro", country: "Brazil", role: "South America Pre-Salt Operations", icon: Ship },
-  { city: "Perth", country: "Australia", role: "Australasia Operations & LNG Support", icon: TrendingUp },
 ];
 
 const GOVERNANCE_COMMITTEES = [
