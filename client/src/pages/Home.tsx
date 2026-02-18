@@ -198,14 +198,14 @@ function CompanyIntro() {
           <p className="text-lg text-white/60 leading-relaxed mb-6">
             Founded in {COMPANY.founded}, Keystone Offshore has grown from a regional offshore services
             provider into a global powerhouse in deepwater infrastructure. Our commitment to safety,
-            innovation, and operational excellence drives everything we do — from designing
+            innovation, and operational excellence drives everything we do, from designing
             next-generation FPSO vessels to pioneering floating offshore wind technology that will
             power communities for decades to come.
           </p>
           <p className="text-lg text-white/60 leading-relaxed">
             With operations spanning {COMPANY.countries} countries and a workforce of {COMPANY.employees} dedicated
-            professionals, we bring unmatched expertise to every project. Our integrated approach — combining
-            engineering, procurement, construction, installation, and operations — delivers measurable
+            professionals, we bring unmatched expertise to every project. Our integrated approach, combining
+            engineering, procurement, construction, installation, and operations, delivers measurable
             value at every stage of the asset lifecycle, reducing risk and maximizing returns for our
             clients and stakeholders.
           </p>

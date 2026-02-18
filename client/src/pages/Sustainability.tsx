@@ -59,7 +59,7 @@ export default function Sustainability() {
                 Building a Sustainable Future for Our Oceans
               </h1>
               <p className="text-lg lg:text-xl text-white/60 max-w-2xl leading-relaxed mb-8" data-testid="text-hero-description">
-                At {COMPANY.shortName}, sustainability is not an afterthought — it is foundational to how we design, build,
+                At {COMPANY.shortName}, sustainability is not an afterthought; it is foundational to how we design, build,
                 and operate. We are committed to protecting marine ecosystems, empowering communities, and driving the
                 energy transition while delivering long-term value for all stakeholders.
               </p>
@@ -111,7 +111,7 @@ export default function Sustainability() {
               Our Sustainability Framework
             </h2>
             <p className="text-white/60 leading-relaxed">
-              Our ESG strategy is built on five interconnected pillars that guide every decision we make — from boardroom
+              Our ESG strategy is built on five interconnected pillars that guide every decision we make, from boardroom
               strategy to offshore operations. Aligned with the UN Sustainable Development Goals, our framework drives
               measurable progress across environmental, social, and governance dimensions.
             </p>
@@ -157,7 +157,7 @@ export default function Sustainability() {
               <p className="text-white/70 leading-relaxed mb-6">
                 As an offshore energy infrastructure company, we recognize our unique responsibility to protect the marine
                 environments in which we operate. Our Environmental Management System (EMS) is certified to ISO 14001:2015
-                and integrates environmental considerations into every phase of our project lifecycle — from initial design
+                and integrates environmental considerations into every phase of our project lifecycle, from initial design
                 and engineering through construction, operations, and eventual decommissioning.
               </p>
               <p className="text-white/70 leading-relaxed mb-6">
@@ -246,7 +246,7 @@ export default function Sustainability() {
           <div className="grid grid-cols-1 lg:grid-cols-2 gap-16 items-start mb-16">
             <motion.div {...fadeUp}>
               <p className="text-white/70 leading-relaxed mb-6">
-                Safety is not just a priority at {COMPANY.shortName} — it is a core value that defines who we are.
+                Safety is not just a priority at {COMPANY.shortName}; it is a core value that defines who we are.
                 Our Target Zero program is built on the belief that every incident is preventable and that every
                 person deserves to return home safely at the end of every shift. This philosophy is embedded in our
                 culture from the boardroom to the deck plate, supported by rigorous management systems, continuous
@@ -260,8 +260,8 @@ export default function Sustainability() {
                 of safety training across our global workforce.
               </p>
               <p className="text-white/70 leading-relaxed mb-6">
-                Our Stop Work Authority empowers every individual — regardless of role or seniority — to halt any
-                operation they believe is unsafe, without fear of reprisal. This culture of psychological safety has
+                Our Stop Work Authority empowers every individual, regardless of role or seniority, to halt any
+                operation they believe is unsafe without fear of reprisal. This culture of psychological safety has
                 been instrumental in preventing potential incidents. In 2025, over 1,200 stop-work interventions were
                 recorded, each one reviewed and celebrated as a demonstration of our safety-first culture.
               </p>
@@ -343,12 +343,12 @@ export default function Sustainability() {
                 Our workforce of {COMPANY.employees} people spans over 60 nationalities across {COMPANY.countries} countries.
                 We have set ambitious targets to achieve 40% gender diversity across our total workforce and 35% women in
                 senior leadership positions by 2028. As of 2025, we have reached 32% overall gender diversity and 28%
-                women in leadership — significant progress in a traditionally male-dominated industry.
+                women in leadership, which represents significant progress in a traditionally male-dominated industry.
               </p>
               <p className="text-white/70 leading-relaxed mb-6">
-                Our Employee Resource Groups (ERGs) are a cornerstone of our inclusion culture. Six active ERGs — including
+                Our Employee Resource Groups (ERGs) are a cornerstone of our inclusion culture. Six active ERGs, including
                 Women in Offshore, Cultural Heritage Network, Pride Alliance, Veterans & Reservists, Young Professionals
-                Forum, and Ability Network — provide mentorship, advocacy, and community-building opportunities. Each ERG
+                Forum, and Ability Network, provide mentorship, advocacy, and community-building opportunities. Each ERG
                 is sponsored by an executive leader and receives dedicated funding to drive programs and events.
               </p>
               <p className="text-white/70 leading-relaxed">
@@ -481,8 +481,8 @@ export default function Sustainability() {
                 payments are permitted under any circumstances.
               </p>
               <p className="text-white/70 leading-relaxed mb-6">
-                Our Speak Up program provides multiple confidential channels — including a 24/7 multilingual hotline,
-                online portal, and in-person reporting options — through which any person can raise concerns about
+                Our Speak Up program provides multiple confidential channels, including a 24/7 multilingual hotline,
+                online portal, and in-person reporting options, through which any person can raise concerns about
                 potential misconduct without fear of retaliation. All reports are investigated by an independent team
                 and overseen by the Board's Audit & Risk Committee. In 2025, we received 142 reports through our
                 Speak Up channels, with a 95% investigation closure rate within 60 days.

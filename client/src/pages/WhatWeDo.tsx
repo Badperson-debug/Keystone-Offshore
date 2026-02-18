@@ -216,7 +216,7 @@ export default function WhatWeDo() {
                 What We Do
               </h1>
               <p className="text-xl lg:text-2xl text-white/60 max-w-2xl leading-relaxed mb-10" data-testid="text-hero-subtitle">
-                World-class offshore solutions spanning the full project lifecycle — from concept and engineering through construction, installation, and decades of safe operations.
+                World-class offshore solutions spanning the full project lifecycle, from concept and engineering through construction, installation, and decades of safe operations.
               </p>
               <div className="flex flex-wrap gap-3">
                 {SERVICES.map((s) => (

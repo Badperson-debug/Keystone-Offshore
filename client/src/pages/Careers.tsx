@@ -72,11 +72,11 @@ const BENEFITS = [
 ];
 
 const VALUES = [
-  { icon: Shield, title: "Safety First", desc: "Every decision we make prioritizes the safety of our people, communities, and the environment. Zero harm is not a target — it is our standard." },
+  { icon: Shield, title: "Safety First", desc: "Every decision we make prioritizes the safety of our people, communities, and the environment. Zero harm is not a target, it is our standard." },
   { icon: Target, title: "Excellence", desc: "We pursue the highest standards in engineering, operations, and service delivery. Mediocrity has no place in deepwater operations." },
   { icon: Users, title: "Collaboration", desc: "Our greatest achievements come from diverse teams working together across disciplines, cultures, and geographies toward shared goals." },
   { icon: Rocket, title: "Innovation", desc: "We challenge conventional thinking and embrace emerging technologies to solve the industry's most complex problems." },
-  { icon: Zap, title: "Integrity", desc: "We operate with transparency, honesty, and accountability in every interaction — with clients, partners, regulators, and each other." },
+  { icon: Zap, title: "Integrity", desc: "We operate with transparency, honesty, and accountability in every interaction with clients, partners, regulators, and each other." },
 ];
 
 const EMPLOYEE_STORIES = [
@@ -85,7 +85,7 @@ const EMPLOYEE_STORIES = [
     role: "Senior Structural Engineer",
     location: "Houston, TX",
     years: 6,
-    quote: "When I joined Keystone, I was a junior engineer fresh out of grad school. Six years later, I've led the structural design for two FPSOs and spent a year on assignment in Singapore. The mentorship culture here is unlike anything I've experienced — senior engineers genuinely invest in your growth. Every day, I get to solve problems that push the boundaries of what's possible in deepwater engineering.",
+    quote: "When I joined Keystone, I was a junior engineer fresh out of grad school. Six years later, I've led the structural design for two FPSOs and spent a year on assignment in Singapore. The mentorship culture here is unlike anything I've experienced; senior engineers genuinely invest in your growth. Every day, I get to solve problems that push the boundaries of what's possible in deepwater engineering.",
   },
   {
     name: "Carlos Mendes",
@@ -99,7 +99,7 @@ const EMPLOYEE_STORIES = [
     role: "Data Scientist, Digital Services",
     location: "San Francisco, CA",
     years: 3,
-    quote: "I came from a pure tech background and was initially uncertain about the energy sector. But Keystone's digital transformation work is genuinely cutting-edge — we're deploying machine learning models that predict equipment failures weeks in advance. The innovation culture here rivals anything in Silicon Valley, and the impact of our work is tangible: fewer unplanned shutdowns, safer operations, and reduced emissions.",
+    quote: "I came from a pure tech background and was initially uncertain about the energy sector. But Keystone's digital transformation work is genuinely cutting-edge. We're deploying machine learning models that predict equipment failures weeks in advance. The innovation culture here rivals anything in Silicon Valley, and the impact of our work is tangible: fewer unplanned shutdowns, safer operations, and reduced emissions.",
   },
 ];
 
@@ -167,10 +167,10 @@ export default function Careers() {
                 Our work environment blends the rigor of heavy engineering with the agility of a technology company. We invest heavily in state-of-the-art facilities, collaborative workspaces, and digital tools that enable our teams to operate at the highest level. Whether you're modeling wave loads on a floating wind platform, developing predictive maintenance algorithms, or managing complex procurement across three continents, you'll have the resources and support to do your best work.
               </p>
               <p>
-                Professional development is not an afterthought at Keystone — it is central to our strategy. We run internal leadership academies, sponsor advanced degrees and industry certifications, and offer structured rotation programs that give engineers and managers cross-functional exposure. Our people frequently move between offices in San Francisco, Houston, Singapore, and London, building global networks and deepening their expertise along the way.
+                Professional development is not an afterthought at Keystone; it is central to our strategy. We run internal leadership academies, sponsor advanced degrees and industry certifications, and offer structured rotation programs that give engineers and managers cross-functional exposure. Our people frequently move between offices in San Francisco, Houston, Singapore, and London, building global networks and deepening their expertise along the way.
               </p>
               <p>
-                Innovation is in our DNA. With a $200M annual R&D budget, we encourage teams to experiment, prototype, and challenge conventional thinking. Our patent incentive program rewards breakthrough ideas, and our biannual hackathons bring together engineers, data scientists, and operations professionals to solve real-world problems. Several of our most impactful technologies — including our AI-powered predictive maintenance platform — originated from these grassroots innovation initiatives.
+                Innovation is in our DNA. With a $200M annual R&D budget, we encourage teams to experiment, prototype, and challenge conventional thinking. Our patent incentive program rewards breakthrough ideas, and our biannual hackathons bring together engineers, data scientists, and operations professionals to solve real-world problems. Several of our most impactful technologies, including our AI-powered predictive maintenance platform, originated from these grassroots innovation initiatives.
               </p>
             </div>
           </motion.div>
@@ -183,7 +183,7 @@ export default function Careers() {
             <div className="text-cyan-400 text-sm font-medium tracking-[0.15em] uppercase mb-3">Benefits & Perks</div>
             <h2 className="text-3xl lg:text-4xl font-bold text-white mb-6" data-testid="text-benefits-title">Why Join Us</h2>
             <p className="text-white/60 leading-relaxed text-lg">
-              We offer a comprehensive benefits package designed to support your health, wealth, growth, and well-being — because great work starts with people who feel valued and empowered.
+              We offer a comprehensive benefits package designed to support your health, wealth, growth, and well-being because great work starts with people who feel valued and empowered.
             </p>
           </motion.div>
 
@@ -213,7 +213,7 @@ export default function Careers() {
             <div className="text-cyan-400 text-sm font-medium tracking-[0.15em] uppercase mb-3">Our Principles</div>
             <h2 className="text-3xl lg:text-4xl font-bold text-white mb-6" data-testid="text-values-title">Our Values</h2>
             <p className="text-white/60 leading-relaxed text-lg">
-              Our values are not aspirational slogans — they are the operational principles that guide every project, every decision, and every interaction across our global organization.
+              Our values are not aspirational slogans; they are the operational principles that guide every project, every decision, and every interaction across our global organization.
             </p>
           </motion.div>
 

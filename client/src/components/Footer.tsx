@@ -135,7 +135,7 @@ export default function Footer() {
 
         <div className="border-t border-white/10 py-6 flex flex-col md:flex-row items-center justify-between gap-4">
           <div className="text-xs">
-            &copy; {new Date().getFullYear()} {COMPANY.name}. All rights reserved. | Ticker: KYOF
+            &copy; {new Date().getFullYear()} {COMPANY.name}. All rights reserved.
           </div>
           <div className="flex flex-wrap items-center justify-center gap-6 text-xs">
             <Link href="/sustainability#ethics">

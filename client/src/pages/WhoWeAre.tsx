@@ -89,7 +89,7 @@ function PageHero() {
             <div className="text-cyan-400 text-sm font-medium tracking-[0.15em] uppercase mb-4" data-testid="text-hero-label">About Us</div>
             <h1 className="text-4xl lg:text-6xl font-bold text-white mb-4" data-testid="text-hero-title">Who We Are</h1>
             <p className="text-lg lg:text-xl text-white/60 max-w-2xl leading-relaxed">
-              Since {COMPANY.founded}, {COMPANY.name} has pioneered deepwater ocean infrastructure — building the vessels,
+              Since {COMPANY.founded}, {COMPANY.name} has pioneered deepwater ocean infrastructure, building the vessels,
               technologies, and partnerships that power the global energy transition.
             </p>
             <div className="flex flex-wrap items-center gap-6 mt-8">
@@ -127,13 +127,13 @@ export default function WhoWeAre() {
                 Founded in {COMPANY.founded} by a group of visionary offshore engineers in Houston, Texas, {COMPANY.name} began as a small deepwater engineering consultancy with a bold ambition: to redefine what was possible in floating production systems. With just 12 employees and a single office, the founders set out to challenge the status quo of offshore operations.
               </p>
               <p className="text-white/60 leading-relaxed mb-6">
-                Over nearly three decades, we have grown into one of the world's most respected names in deepwater ocean infrastructure. Our journey has been marked by industry firsts — from pioneering modular FPSO construction techniques that cut delivery timelines by 30%, to developing the first AI-powered fleet management system capable of processing over one million data points per day.
+                Over nearly three decades, we have grown into one of the world's most respected names in deepwater ocean infrastructure. Our journey has been marked by industry firsts, including pioneering modular FPSO construction techniques that cut delivery timelines by 30%, and developing the first AI-powered fleet management system capable of processing over one million data points per day.
               </p>
               <p className="text-white/60 leading-relaxed mb-6">
                 Today, {COMPANY.shortName} operates across {COMPANY.countries} countries with a workforce of {COMPANY.employees} dedicated professionals representing more than 60 nationalities. Our fleet of {COMPANY.vessels} state-of-the-art vessels serves some of the most technically challenging deepwater basins on Earth, from the pre-salt fields of Brazil to the turbulent waters of the North Sea.
               </p>
               <p className="text-white/60 leading-relaxed">
-                As the energy landscape evolves, so do we. Our strategic expansion into floating offshore wind, digital services, and carbon capture technologies reflects our commitment to leading the industry toward a cleaner, more sustainable future — while never losing sight of the engineering excellence and safety culture that built our reputation.
+                As the energy landscape evolves, so do we. Our strategic expansion into floating offshore wind, digital services, and carbon capture technologies reflects our commitment to leading the industry toward a cleaner, more sustainable future, while never losing sight of the engineering excellence and safety culture that built our reputation.
               </p>
             </motion.div>
             <motion.div initial={{ opacity: 0, x: 30 }} whileInView={{ opacity: 1, x: 0 }} viewport={{ once: true }} transition={{ duration: 0.5 }}>
@@ -201,7 +201,7 @@ export default function WhoWeAre() {
             <h2 className="text-3xl lg:text-4xl font-bold text-white mb-4">Engineering Excellence, Delivered Safely</h2>
             <p className="text-white/60 max-w-3xl mx-auto leading-relaxed">
               At {COMPANY.shortName}, our approach is built on four interconnected pillars that guide every project, every decision,
-              and every interaction — from initial concept through decades of operation.
+              and every interaction, from initial concept through decades of operation.
             </p>
           </motion.div>
 
@@ -210,17 +210,17 @@ export default function WhoWeAre() {
               {
                 icon: Shield,
                 title: "Uncompromising Safety Culture",
-                text: "Safety is not a priority — it is a value. Our Zero Harm philosophy is embedded in every aspect of our operations. With an industry-leading Total Recordable Incident Rate (TRIR) of 0.12, we demonstrate that world-class production and world-class safety go hand in hand. Every employee, contractor, and partner is empowered — and expected — to stop work if conditions are unsafe.",
+                text: "Safety is not a priority, it is a value. Our Zero Harm philosophy is embedded in every aspect of our operations. With an industry-leading Total Recordable Incident Rate (TRIR) of 0.12, we demonstrate that world-class production and world-class safety go hand in hand. Every employee, contractor, and partner is empowered and expected to stop work if conditions are unsafe.",
               },
               {
                 icon: Lightbulb,
                 title: "Continuous Innovation",
-                text: "We invest over $200M annually in research and development, driving breakthroughs in modular construction, digital monitoring, emissions reduction, and floating wind technology. Our 50+ patents span deepwater engineering, subsea systems, and AI-driven operations. Innovation at Keystone is not a department — it is a mindset that permeates every level of the organization.",
+                text: "We invest over $200M annually in research and development, driving breakthroughs in modular construction, digital monitoring, emissions reduction, and floating wind technology. Our 50+ patents span deepwater engineering, subsea systems, and AI-driven operations. Innovation at Keystone is not a department, it is a mindset that permeates every level of the organization.",
               },
               {
                 icon: Handshake,
                 title: "Client Partnership",
-                text: "We don't simply execute contracts — we build enduring partnerships. By deeply understanding our clients' strategic objectives and operational challenges, we deliver tailored solutions that maximize asset value over the full lifecycle. Our average client relationship spans over 12 years, a testament to the trust and transparency we bring to every engagement.",
+                text: "We don't simply execute contracts, we build enduring partnerships. By deeply understanding our clients' strategic objectives and operational challenges, we deliver tailored solutions that maximize asset value over the full lifecycle. Our average client relationship spans over 12 years, a testament to the trust and transparency we bring to every engagement.",
               },
               {
                 icon: Award,
@@ -246,10 +246,10 @@ export default function WhoWeAre() {
           <motion.div {...fadeUp}>
             <div className="bg-[#0f1d33]/50 border border-white/5 rounded-md p-8 lg:p-12">
               <p className="text-white/60 leading-relaxed mb-6">
-                Our approach to project delivery is rooted in the principle of "design once, build right." We invest heavily in the front-end engineering and design (FEED) phase to eliminate rework, optimize constructability, and de-risk execution. This philosophy has enabled us to deliver projects on budget and ahead of schedule consistently — including our most recent FPSO, which was completed three months early.
+                Our approach to project delivery is rooted in the principle of "design once, build right." We invest heavily in the front-end engineering and design (FEED) phase to eliminate rework, optimize constructability, and de-risk execution. This philosophy has enabled us to deliver projects on budget and ahead of schedule consistently, including our most recent FPSO, which was completed three months early.
               </p>
               <p className="text-white/60 leading-relaxed">
-                We also recognize that the offshore industry must evolve to meet the challenges of the energy transition. That is why we are integrating sustainability considerations into every phase of the asset lifecycle — from low-emission vessel designs to decommissioning strategies that minimize environmental impact. Our approach ensures that the infrastructure we build today serves both current energy needs and the long-term health of our oceans.
+                We also recognize that the offshore industry must evolve to meet the challenges of the energy transition. That is why we are integrating sustainability considerations into every phase of the asset lifecycle, from low-emission vessel designs to decommissioning strategies that minimize environmental impact. Our approach ensures that the infrastructure we build today serves both current energy needs and the long-term health of our oceans.
               </p>
             </div>
           </motion.div>
@@ -273,7 +273,7 @@ export default function WhoWeAre() {
                 To deliver world-class offshore infrastructure solutions that enable the global energy transition while maintaining the highest standards of safety, environmental responsibility, and operational excellence.
               </p>
               <p className="text-white/50 leading-relaxed">
-                We are committed to creating lasting value for our clients, our people, our shareholders, and the communities in which we operate — ensuring that energy production and environmental stewardship go hand in hand.
+                We are committed to creating lasting value for our clients, our people, our shareholders, and the communities in which we operate, ensuring that energy production and environmental stewardship go hand in hand.
               </p>
             </motion.div>
 
@@ -284,7 +284,7 @@ export default function WhoWeAre() {
                 To be the most trusted and innovative partner in deepwater ocean infrastructure, leading the industry toward a sustainable, zero-emission future where offshore energy powers progress without compromising our planet.
               </p>
               <p className="text-white/50 leading-relaxed">
-                We envision a world where advanced engineering and digital technology unlock the full potential of the ocean — from hydrocarbon production to renewable wind energy and beyond — safely, efficiently, and responsibly.
+                We envision a world where advanced engineering and digital technology unlock the full potential of the ocean, from hydrocarbon production to renewable wind energy and beyond, safely, efficiently, and responsibly.
               </p>
             </motion.div>
 
@@ -304,7 +304,7 @@ export default function WhoWeAre() {
                     <CheckCircle2 className="w-4 h-4 text-cyan-400/60 mt-1 flex-shrink-0" />
                     <div>
                       <span className="text-white font-medium text-sm">{v.label}</span>
-                      <span className="text-white/40 text-sm"> — {v.desc}</span>
+                      <span className="text-white/40 text-sm">: {v.desc}</span>
                     </div>
                   </li>
                 ))}
@@ -383,7 +383,7 @@ export default function WhoWeAre() {
           <motion.div {...fadeUp}>
             <div className="bg-[#0f1d33]/50 border border-white/5 rounded-md p-8 lg:p-12">
               <p className="text-white/60 leading-relaxed mb-6">
-                Our global footprint is more than a collection of offices — it is an interconnected network of expertise, culture, and capability. Each regional hub is staffed with local professionals who understand the regulatory environment, supply chain dynamics, and community expectations of their markets. This local knowledge, combined with Keystone's global standards and resources, allows us to execute complex projects efficiently and responsibly.
+                Our global footprint is more than a collection of offices, it is an interconnected network of expertise, culture, and capability. Each regional hub is staffed with local professionals who understand the regulatory environment, supply chain dynamics, and community expectations of their markets. This local knowledge, combined with Keystone's global standards and resources, allows us to execute complex projects efficiently and responsibly.
               </p>
               <p className="text-white/60 leading-relaxed">
                 Our corporate headquarters in {COMPANY.address} serves as the strategic center of the organization, housing our executive leadership, corporate functions, and global coordination teams. From here, we orchestrate operations across time zones and geographies, ensuring seamless project delivery and consistent quality worldwide.
@@ -400,7 +400,7 @@ export default function WhoWeAre() {
             <div className="text-cyan-400 text-sm font-medium tracking-[0.15em] uppercase mb-3">Leadership</div>
             <h2 className="text-3xl lg:text-4xl font-bold text-white mb-4">Executive Leadership Team</h2>
             <p className="text-white/60 max-w-3xl leading-relaxed">
-              Our executive team brings together decades of combined experience in offshore engineering, operations, finance, technology, and sustainability — driving {COMPANY.shortName}'s strategic vision and day-to-day excellence.
+              Our executive team brings together decades of combined experience in offshore engineering, operations, finance, technology, and sustainability, driving {COMPANY.shortName}'s strategic vision and day-to-day excellence.
             </p>
           </motion.div>
 
@@ -546,7 +546,7 @@ export default function WhoWeAre() {
           <motion.div {...fadeUp} className="text-center">
             <h2 className="text-3xl lg:text-4xl font-bold text-white mb-4">Ready to Shape the Future of Offshore Energy?</h2>
             <p className="text-white/60 max-w-2xl mx-auto mb-10 leading-relaxed">
-              Whether you're exploring partnership opportunities, considering a career with {COMPANY.shortName}, or seeking a trusted offshore infrastructure partner — we'd love to hear from you.
+              Whether you're exploring partnership opportunities, considering a career with {COMPANY.shortName}, or seeking a trusted offshore infrastructure partner, we'd love to hear from you.
             </p>
             <div className="flex flex-wrap items-center justify-center gap-4">
               <Link href="/contact">
