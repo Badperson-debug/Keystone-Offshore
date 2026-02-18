@@ -4,6 +4,7 @@ import { storage } from "./storage";
 import { insertContactSchema } from "@shared/schema";
 import { ZodError } from "zod";
 import { fromZodError } from "zod-validation-error";
+import { sendContactNotification } from "./email";
 
 export async function registerRoutes(
   httpServer: Server,
@@ -13,6 +14,16 @@ export async function registerRoutes(
     try {
       const data = insertContactSchema.parse(req.body);
       const contact = await storage.createContact(data);
+
+      sendContactNotification({
+        name: data.name,
+        email: data.email,
+        company: data.company ?? undefined,
+        phone: data.phone ?? undefined,
+        subject: data.subject,
+        message: data.message,
+      }).catch((err) => console.error("Email notification failed:", err));
+
       res.status(201).json({ success: true, id: contact.id });
     } catch (error) {
       if (error instanceof ZodError) {
