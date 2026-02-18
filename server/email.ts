@@ -38,7 +38,7 @@ async function getUncachableResendClient() {
   };
 }
 
-const RECIPIENT_EMAIL = 'support@keystoneoffshoreinc.com';
+const RECIPIENT_EMAIL = 'support@keystoneoffshoreinc.online';
 
 interface ContactEmailData {
   name: string;

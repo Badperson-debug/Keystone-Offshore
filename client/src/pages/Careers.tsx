@@ -288,7 +288,7 @@ export default function Careers() {
           <motion.div {...fadeUpSmall} className="mt-10 text-center">
             <p className="text-white/40 text-sm">
               Don't see the right fit? Send us your resume at{" "}
-              <a href={`mailto:careers@keystoneoffshoreinc.com`} className="text-cyan-400 hover:underline" data-testid="link-careers-email">careers@keystoneoffshoreinc.com</a>
+              <a href={`mailto:careers@keystoneoffshoreinc.online`} className="text-cyan-400 hover:underline" data-testid="link-careers-email">careers@keystoneoffshoreinc.online</a>
               {" "}and we'll keep you in mind for future openings.
             </p>
           </motion.div>
