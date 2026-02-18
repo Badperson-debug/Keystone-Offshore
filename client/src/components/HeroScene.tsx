@@ -1,6 +1,22 @@
-import { useRef, useMemo } from "react";
-import { Canvas, useFrame } from "@react-three/fiber";
+import { useRef, useMemo, useState, useEffect, Component, lazy, Suspense, type ReactNode } from "react";
+import { useFrame } from "@react-three/fiber";
 import * as THREE from "three";
+
+const Canvas = lazy(() => import("@react-three/fiber").then(mod => ({ default: mod.Canvas })));
+
+class WebGLErrorBoundary extends Component<{ children: ReactNode; fallback: ReactNode }, { hasError: boolean }> {
+  constructor(props: { children: ReactNode; fallback: ReactNode }) {
+    super(props);
+    this.state = { hasError: false };
+  }
+  static getDerivedStateFromError() {
+    return { hasError: true };
+  }
+  render() {
+    if (this.state.hasError) return this.props.fallback;
+    return this.props.children;
+  }
+}
 
 function Ocean() {
   const meshRef = useRef<THREE.Mesh>(null);
@@ -114,22 +130,57 @@ function Particles() {
   );
 }
 
+function HeroFallback() {
+  return (
+    <div className="absolute inset-0 z-0 bg-gradient-to-b from-[#0a1e3d] via-[#0a4a7a]/30 to-[#040c18]">
+      <div className="absolute inset-0 opacity-20" style={{
+        backgroundImage: "radial-gradient(circle at 30% 50%, #0a4a7a 0%, transparent 50%), radial-gradient(circle at 70% 30%, #1a5a8a 0%, transparent 40%)"
+      }} />
+    </div>
+  );
+}
+
+function WebGLCheck({ children }: { children: ReactNode }) {
+  const [supported, setSupported] = useState<boolean | null>(null);
+
+  useEffect(() => {
+    try {
+      const canvas = document.createElement("canvas");
+      const gl = canvas.getContext("webgl") || canvas.getContext("experimental-webgl");
+      setSupported(!!gl);
+    } catch {
+      setSupported(false);
+    }
+  }, []);
+
+  if (supported === null) return <HeroFallback />;
+  if (!supported) return <HeroFallback />;
+  return <>{children}</>;
+}
+
 export default function HeroScene() {
   return (
     <div className="absolute inset-0 z-0">
-      <Canvas
-        camera={{ position: [0, 1, 6], fov: 60 }}
-        gl={{ antialias: true, alpha: true }}
-        style={{ background: "transparent" }}
-      >
-        <fog attach="fog" args={["#040c18", 5, 25]} />
-        <ambientLight intensity={0.3} />
-        <directionalLight position={[5, 5, 5]} intensity={0.5} color="#aaddff" />
-        <directionalLight position={[-3, 3, -3]} intensity={0.2} color="#ffaa66" />
-        <Ocean />
-        <FloatingPlatform />
-        <Particles />
-      </Canvas>
+      <WebGLErrorBoundary fallback={<HeroFallback />}>
+        <WebGLCheck>
+          <Suspense fallback={<HeroFallback />}>
+            <Canvas
+              camera={{ position: [0, 1, 6], fov: 60 }}
+              gl={{ antialias: true, alpha: true }}
+              style={{ background: "transparent" }}
+              onCreated={() => {}}
+            >
+              <fog attach="fog" args={["#040c18", 5, 25]} />
+              <ambientLight intensity={0.3} />
+              <directionalLight position={[5, 5, 5]} intensity={0.5} color="#aaddff" />
+              <directionalLight position={[-3, 3, -3]} intensity={0.2} color="#ffaa66" />
+              <Ocean />
+              <FloatingPlatform />
+              <Particles />
+            </Canvas>
+          </Suspense>
+        </WebGLCheck>
+      </WebGLErrorBoundary>
     </div>
   );
 }

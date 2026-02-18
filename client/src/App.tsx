@@ -20,16 +20,22 @@ import { useLocation } from "wouter";
 function ScrollToTop() {
   const [location] = useLocation();
   useEffect(() => {
-    if (location.includes("#")) {
-      const id = location.split("#")[1];
-      setTimeout(() => {
+    const hash = window.location.hash;
+    if (hash) {
+      const id = hash.replace("#", "");
+      const tryScroll = (attempts: number) => {
         const el = document.getElementById(id);
         if (el) {
-          el.scrollIntoView({ behavior: "smooth", block: "start" });
+          const navHeight = 80;
+          const y = el.getBoundingClientRect().top + window.scrollY - navHeight;
+          window.scrollTo({ top: y, behavior: "smooth" });
+        } else if (attempts < 10) {
+          setTimeout(() => tryScroll(attempts + 1), 150);
         }
-      }, 100);
+      };
+      setTimeout(() => tryScroll(0), 100);
     } else {
-      window.scrollTo({ top: 0, behavior: "smooth" });
+      window.scrollTo({ top: 0, behavior: "instant" as ScrollBehavior });
     }
   }, [location]);
   return null;

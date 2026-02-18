@@ -61,18 +61,8 @@ export default function Navigation() {
         <div className="max-w-7xl mx-auto px-4 lg:px-6">
           <div className="flex items-center justify-between h-16 lg:h-20">
             <Link href="/" data-testid="link-logo">
-              <div className="flex items-center gap-3 cursor-pointer">
-                <div className="w-10 h-10 rounded-md bg-gradient-to-br from-cyan-400 to-blue-600 flex items-center justify-center">
-                  <span className="text-white font-bold text-lg font-sans">K</span>
-                </div>
-                <div className="hidden sm:block">
-                  <div className="text-white font-semibold text-base leading-tight tracking-tight">
-                    Keystone Offshore
-                  </div>
-                  <div className="text-cyan-400/80 text-[10px] uppercase tracking-[0.2em] leading-tight">
-                    Inc
-                  </div>
-                </div>
+              <div className="flex items-center cursor-pointer">
+                <img src="/images/keystone-logo.png" alt="Keystone Offshore Inc" className="h-14 lg:h-16 w-auto object-contain" />
               </div>
             </Link>
 
