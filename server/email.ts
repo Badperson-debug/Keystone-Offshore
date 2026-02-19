@@ -1,44 +1,14 @@
 import { Resend } from 'resend';
 
-let connectionSettings: any;
-
-async function getCredentials() {
-  const hostname = process.env.REPLIT_CONNECTORS_HOSTNAME;
-  const xReplitToken = process.env.REPL_IDENTITY
-    ? 'repl ' + process.env.REPL_IDENTITY
-    : process.env.WEB_REPL_RENEWAL
-    ? 'depl ' + process.env.WEB_REPL_RENEWAL
-    : null;
-
-  if (!xReplitToken) {
-    throw new Error('X_REPLIT_TOKEN not found for repl/depl');
-  }
-
-  connectionSettings = await fetch(
-    'https://' + hostname + '/api/v2/connection?include_secrets=true&connector_names=resend',
-    {
-      headers: {
-        'Accept': 'application/json',
-        'X_REPLIT_TOKEN': xReplitToken
-      }
-    }
-  ).then(res => res.json()).then(data => data.items?.[0]);
-
-  if (!connectionSettings || (!connectionSettings.settings.api_key)) {
-    throw new Error('Resend not connected');
-  }
-  return { apiKey: connectionSettings.settings.api_key, fromEmail: connectionSettings.settings.from_email };
-}
-
-async function getUncachableResendClient() {
-  const { apiKey, fromEmail } = await getCredentials();
-  return {
-    client: new Resend(apiKey),
-    fromEmail
-  };
-}
-
 const RECIPIENT_EMAIL = 'support@keystoneoffshoreinc.online';
+
+function getResendClient() {
+  const apiKey = process.env.RESEND_API_KEY;
+  if (!apiKey) {
+    throw new Error('RESEND_API_KEY environment variable is not set');
+  }
+  return new Resend(apiKey);
+}
 
 interface ContactEmailData {
   name: string;
@@ -51,10 +21,10 @@ interface ContactEmailData {
 
 export async function sendContactNotification(data: ContactEmailData): Promise<void> {
   try {
-    const { client, fromEmail } = await getUncachableResendClient();
+    const client = getResendClient();
 
     await client.emails.send({
-      from: fromEmail || 'Keystone Offshore <onboarding@resend.dev>',
+      from: 'Keystone Offshore <support@keystoneoffshoreinc.online>',
       to: RECIPIENT_EMAIL,
       subject: `New Contact Form: ${data.subject} - from ${data.name}`,
       html: `
