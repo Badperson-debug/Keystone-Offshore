@@ -31,7 +31,7 @@ export default function Footer() {
         <div className="py-16 grid grid-cols-1 md:grid-cols-2 lg:grid-cols-6 gap-10">
           <div className="lg:col-span-2">
             <div className="mb-5">
-              <img src="/images/keystone-logo-new.png" alt="Keystone Offshore Inc" className="h-16 w-auto object-contain" />
+              <img src="/images/keystone-logo-new.png" alt="Keystone Offshore Inc" className="h-16 w-auto object-contain mix-blend-screen brightness-150" />
             </div>
             <p className="text-sm leading-relaxed mb-4 max-w-sm">
               The world's deepwater ocean-infrastructure leader. Delivering sustainable offshore solutions that power the global energy transition.

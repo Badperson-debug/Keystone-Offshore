@@ -62,7 +62,7 @@ export default function Navigation() {
           <div className="flex items-center justify-between h-16 lg:h-20">
             <Link href="/" data-testid="link-logo">
               <div className="flex items-center cursor-pointer">
-                <img src="/images/keystone-logo-new.png" alt="Keystone Offshore Inc" className="h-14 lg:h-16 w-auto object-contain" />
+                <img src="/images/keystone-logo-new.png" alt="Keystone Offshore Inc" className="h-14 lg:h-16 w-auto object-contain mix-blend-screen brightness-150" />
               </div>
             </Link>
 
