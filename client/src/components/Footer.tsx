@@ -31,7 +31,14 @@ export default function Footer() {
         <div className="py-16 grid grid-cols-1 md:grid-cols-2 lg:grid-cols-6 gap-10">
           <div className="lg:col-span-2">
             <div className="mb-5">
-              <img src="/images/keystone-logo-new.png" alt="Keystone Offshore Inc" className="h-16 w-auto object-contain mix-blend-screen brightness-150" />
+              <div className="flex items-center gap-3">
+                <svg viewBox="0 0 40 40" className="h-10 w-10 flex-shrink-0" fill="none" xmlns="http://www.w3.org/2000/svg">
+                  <path d="M20 6L34 20L20 34L6 20L20 6Z" stroke="white" strokeWidth="2" fill="none" />
+                  <path d="M20 13L27 20L20 27L13 20L20 13Z" stroke="white" strokeWidth="1.5" fill="none" />
+                  <circle cx="20" cy="20" r="2.5" fill="white" />
+                </svg>
+                <span className="text-white font-bold text-xl tracking-wide" style={{ fontFamily: "'Plus Jakarta Sans', sans-serif" }}>KEYSTONE OFFSHORE INC</span>
+              </div>
             </div>
             <p className="text-sm leading-relaxed mb-4 max-w-sm">
               The world's deepwater ocean-infrastructure leader. Delivering sustainable offshore solutions that power the global energy transition.

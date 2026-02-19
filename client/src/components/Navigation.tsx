@@ -61,8 +61,13 @@ export default function Navigation() {
         <div className="max-w-7xl mx-auto px-4 lg:px-6">
           <div className="flex items-center justify-between h-16 lg:h-20">
             <Link href="/" data-testid="link-logo">
-              <div className="flex items-center cursor-pointer">
-                <img src="/images/keystone-logo-new.png" alt="Keystone Offshore Inc" className="h-14 lg:h-16 w-auto object-contain mix-blend-screen brightness-150" />
+              <div className="flex items-center gap-3 cursor-pointer">
+                <svg viewBox="0 0 40 40" className="h-9 lg:h-10 w-9 lg:w-10 flex-shrink-0" fill="none" xmlns="http://www.w3.org/2000/svg">
+                  <path d="M20 6L34 20L20 34L6 20L20 6Z" stroke="white" strokeWidth="2" fill="none" />
+                  <path d="M20 13L27 20L20 27L13 20L20 13Z" stroke="white" strokeWidth="1.5" fill="none" />
+                  <circle cx="20" cy="20" r="2.5" fill="white" />
+                </svg>
+                <span className="text-white font-bold text-lg lg:text-xl tracking-wide" style={{ fontFamily: "'Plus Jakarta Sans', sans-serif" }}>KEYSTONE OFFSHORE INC</span>
               </div>
             </Link>
 
