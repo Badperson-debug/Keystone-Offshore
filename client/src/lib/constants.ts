@@ -182,7 +182,7 @@ export const NEWS_ITEMS = [
     title: "Construction Milestone: FPSO Pacific Horizon Hull Integration Complete",
     date: "January 5, 2026",
     category: "Operations",
-    excerpt: "The massive hull integration for the FPSO Pacific Horizon has been completed at our Singapore yard, marking a major milestone in the vessel's construction timeline.",
+    excerpt: "The massive hull integration for the FPSO Pacific Horizon has been completed at our San Francisco yard, marking a major milestone in the vessel's construction timeline.",
     image: "/images/construction.png",
   },
 ];

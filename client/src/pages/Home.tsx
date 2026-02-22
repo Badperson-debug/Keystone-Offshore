@@ -284,7 +284,7 @@ function ProductsSolutions() {
       title: "Construction & Yard Services",
       image: "/images/singapore-yards.jpg",
       description:
-        "Full-service shipyard fabrication, FPSO hull construction, topside integration, and marine conversion services from our world-class facilities in Singapore and beyond. We deliver complex construction projects on schedule and to the highest quality standards.",
+        "Full-service shipyard fabrication, FPSO hull construction, topside integration, and marine conversion services from our world-class facilities in San Francisco and beyond. We deliver complex construction projects on schedule and to the highest quality standards.",
     },
   ];
 
@@ -523,7 +523,7 @@ function GlobalOperations() {
     },
     {
       name: "Southeast Asia",
-      description: "Regional hub in Singapore with world-class shipyard facilities and growing presence in Vietnam, Malaysia, and Indonesia.",
+      description: "Regional hub in San Francisco with world-class engineering facilities supporting Pacific Rim operations and offshore wind development.",
       projects: "6 Active Projects",
     },
     {

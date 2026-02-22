@@ -81,7 +81,7 @@ const SERVICE_DETAILS: Record<
     icon: Cpu,
     extendedDescription: [
       "Keystone Digital is our integrated technology platform that transforms how offshore assets are monitored, managed, and optimized. Built on a cloud-native architecture, our platform ingests over one million data points per day from sensors deployed across our global fleet, applying advanced AI and machine learning algorithms to deliver actionable operational intelligence.",
-      "Our predictive maintenance engine has reduced unplanned downtime by 40% across the fleet, identifying potential equipment failures weeks before they occur. Real-time digital twins of each FPSO provide operators and engineers with a complete virtual representation of vessel systems, enabling remote diagnostics, scenario planning, and performance optimization from our Houston and Singapore operations centers.",
+      "Our predictive maintenance engine has reduced unplanned downtime by 40% across the fleet, identifying potential equipment failures weeks before they occur. Real-time digital twins of each FPSO provide operators and engineers with a complete virtual representation of vessel systems, enabling remote diagnostics, scenario planning, and performance optimization from our Houston and San Francisco operations centers.",
       "Beyond our own fleet, we offer Keystone Digital as a service to third-party asset owners and operators seeking to modernize their offshore operations. Our platform integrates seamlessly with existing SCADA systems, historians, and enterprise resource planning tools, providing a unified operational view across diverse asset portfolios.",
     ],
     capabilities: [
@@ -169,7 +169,7 @@ const PRODUCTS = [
   {
     title: "Construction & Yard Services",
     description:
-      "World-class fabrication and integration capabilities at our Singapore yard complex, supporting FPSO conversions, newbuild modules, and marine structures.",
+      "World-class fabrication and integration capabilities at our San Francisco yard complex, supporting FPSO conversions, newbuild modules, and marine structures.",
     image: "/images/singapore-yards.jpg",
     link: "/what-we-do#fpso",
   },
@@ -459,7 +459,7 @@ export default function WhatWeDo() {
                 Engineering Excellence
               </h2>
               <p className="text-white/60 leading-relaxed mb-5">
-                At the core of Keystone Offshore is a relentless commitment to engineering innovation. Our global R&D centers in Houston, Singapore, and Oslo employ over 400 engineers and scientists who work at the intersection of offshore engineering, digital technology, and environmental science.
+                At the core of Keystone Offshore is a relentless commitment to engineering innovation. Our global R&D centers in Houston, San Francisco, and Oslo employ over 400 engineers and scientists who work at the intersection of offshore engineering, digital technology, and environmental science.
               </p>
               <p className="text-white/60 leading-relaxed mb-5">
                 We invest over $200 million annually in research and development, focusing on breakthrough technologies that improve safety, reduce emissions, and enhance the efficiency of offshore energy production. Our patent portfolio of 50+ active patents spans floating platform design, subsea systems, digital analytics, and emission-reduction technologies.

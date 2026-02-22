@@ -37,7 +37,7 @@ const fadeUp = {
 const MILESTONES = [
   { year: "1997", title: "Founded in Houston", description: "Keystone Offshore established as a specialized deepwater engineering consultancy with a team of 12 engineers." },
   { year: "2002", title: "First FPSO Contract", description: "Awarded first major FPSO engineering contract for a West Africa deepwater field, marking the company's entry into floating production." },
-  { year: "2007", title: "Singapore Operations", description: "Opened fabrication and integration facility in Singapore, expanding construction capabilities to serve the Asia-Pacific market." },
+  { year: "2007", title: "West Coast Expansion", description: "Opened engineering and operations center in San Francisco, expanding the company's footprint to serve the Pacific Rim and emerging renewable energy markets." },
   { year: "2012", title: "Fleet Milestone", description: "Surpassed 10 FPSO vessels in operation worldwide, establishing Keystone as a top-tier floating production operator." },
   { year: "2018", title: "Digital Transformation", description: "Launched proprietary AI-powered digital monitoring platform, revolutionizing predictive maintenance across the entire fleet." },
   { year: "2021", title: "Floating Wind Entry", description: "Entered the floating offshore wind sector with a 3.2GW development pipeline, leveraging decades of deepwater platform expertise." },
@@ -63,8 +63,7 @@ const LEADER_BIOS: Record<string, string> = {
 
 const GLOBAL_OFFICES = [
   { city: "Houston", country: "United States", role: "Americas Headquarters & Engineering Hub", icon: Building2 },
-  { city: "Singapore", country: "Singapore", role: "Asia-Pacific Hub & Fabrication Center", icon: Anchor },
-  { city: "Rio de Janeiro", country: "Brazil", role: "South America Pre-Salt Operations", icon: Ship },
+  { city: "San Francisco", country: "United States", role: "West Coast Engineering & Renewables Hub", icon: Anchor },
 ];
 
 const GOVERNANCE_COMMITTEES = [

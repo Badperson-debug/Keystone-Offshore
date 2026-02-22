@@ -27,15 +27,15 @@ import {
 
 const OPEN_POSITIONS = [
   { title: "Senior FPSO Engineer", location: "Houston, TX", type: "Full-time", department: "Engineering" },
-  { title: "Naval Architect", location: "Singapore", type: "Full-time", department: "Engineering" },
+  { title: "Naval Architect", location: "San Francisco, CA", type: "Full-time", department: "Engineering" },
   { title: "HSE Manager", location: "Houston, TX", type: "Full-time", department: "Safety" },
   { title: "Digital Transformation Lead", location: "San Francisco, CA", type: "Full-time", department: "Digital" },
-  { title: "Structural Engineer", location: "Singapore", type: "Full-time", department: "Engineering" },
+  { title: "Structural Engineer", location: "San Francisco, CA", type: "Full-time", department: "Engineering" },
   { title: "Project Manager, Offshore Wind", location: "San Francisco, CA", type: "Full-time", department: "Projects" },
-  { title: "Marine Operations Superintendent", location: "Rio de Janeiro, Brazil", type: "Full-time", department: "Operations" },
+  { title: "Marine Operations Superintendent", location: "San Francisco, CA", type: "Full-time", department: "Operations" },
   { title: "Data Scientist, Predictive Maintenance", location: "Houston, TX", type: "Full-time", department: "Digital" },
   { title: "Environmental Compliance Specialist", location: "San Francisco, CA", type: "Full-time", department: "Sustainability" },
-  { title: "Procurement Manager", location: "Singapore", type: "Full-time", department: "Procurement" },
+  { title: "Procurement Manager", location: "San Francisco, CA", type: "Full-time", department: "Procurement" },
 ];
 
 const BENEFITS = [
@@ -85,12 +85,12 @@ const EMPLOYEE_STORIES = [
     role: "Senior Structural Engineer",
     location: "Houston, TX",
     years: 6,
-    quote: "When I joined Keystone, I was a junior engineer fresh out of grad school. Six years later, I've led the structural design for two FPSOs and spent a year on assignment in Singapore. The mentorship culture here is unlike anything I've experienced; senior engineers genuinely invest in your growth. Every day, I get to solve problems that push the boundaries of what's possible in deepwater engineering.",
+    quote: "When I joined Keystone, I was a junior engineer fresh out of grad school. Six years later, I've led the structural design for two FPSOs and spent a year on assignment in San Francisco. The mentorship culture here is unlike anything I've experienced; senior engineers genuinely invest in your growth. Every day, I get to solve problems that push the boundaries of what's possible in deepwater engineering.",
   },
   {
     name: "Carlos Mendes",
     role: "Marine Operations Superintendent",
-    location: "Rio de Janeiro, Brazil",
+    location: "San Francisco, CA",
     years: 9,
     quote: "What keeps me at Keystone is the trust the company places in its people. I've been given the autonomy to lead critical offshore operations and the resources to do it safely and effectively. The global mobility program allowed me to work in three countries, and every assignment broadened my perspective. This is a company that genuinely walks the talk on safety and professional development.",
   },
@@ -167,7 +167,7 @@ export default function Careers() {
                 Our work environment blends the rigor of heavy engineering with the agility of a technology company. We invest heavily in state-of-the-art facilities, collaborative workspaces, and digital tools that enable our teams to operate at the highest level. Whether you're modeling wave loads on a floating wind platform, developing predictive maintenance algorithms, or managing complex procurement across three continents, you'll have the resources and support to do your best work.
               </p>
               <p>
-                Professional development is not an afterthought at Keystone; it is central to our strategy. We run internal leadership academies, sponsor advanced degrees and industry certifications, and offer structured rotation programs that give engineers and managers cross-functional exposure. Our people frequently move between offices in San Francisco, Houston, Singapore, and London, building global networks and deepening their expertise along the way.
+                Professional development is not an afterthought at Keystone; it is central to our strategy. We run internal leadership academies, sponsor advanced degrees and industry certifications, and offer structured rotation programs that give engineers and managers cross-functional exposure. Our people frequently move between offices in San Francisco, Houston, and London, building global networks and deepening their expertise along the way.
               </p>
               <p>
                 Innovation is in our DNA. With a $200M annual R&D budget, we encourage teams to experiment, prototype, and challenge conventional thinking. Our patent incentive program rewards breakthrough ideas, and our biannual hackathons bring together engineers, data scientists, and operations professionals to solve real-world problems. Several of our most impactful technologies, including our AI-powered predictive maintenance platform, originated from these grassroots innovation initiatives.
@@ -346,7 +346,7 @@ export default function Careers() {
                   Our Graduate Development Program is a two-year rotational experience designed for recent university graduates in engineering, data science, geosciences, and business disciplines. Participants rotate through three distinct business units, gaining hands-on exposure to FPSO operations, floating wind development, and digital services while receiving structured mentorship from senior leaders.
                 </p>
                 <p>
-                  Summer internships run 10-12 weeks and are available at our offices in San Francisco, Houston, Singapore, and London. Interns work on meaningful projects alongside experienced professionals, attend executive speaker series, and present their work to leadership at the end of the program. Over 60% of our interns receive full-time return offers.
+                  Summer internships run 10-12 weeks and are available at our offices in San Francisco, Houston, and London. Interns work on meaningful projects alongside experienced professionals, attend executive speaker series, and present their work to leadership at the end of the program. Over 60% of our interns receive full-time return offers.
                 </p>
                 <p>
                   We also partner with leading universities worldwide to sponsor research projects, capstone design challenges, and scholarship programs that build the next generation of offshore engineering talent.

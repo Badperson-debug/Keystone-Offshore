@@ -178,7 +178,7 @@ export default function Sustainability() {
                 Water management is a critical focus area. All our FPSOs are equipped with advanced produced water treatment
                 systems that exceed regulatory discharge standards by a factor of five. Our onshore facilities use closed-loop
                 water recycling systems, reducing freshwater consumption by 60% since 2020. We are currently piloting
-                zero-liquid-discharge technology at our Singapore fabrication yard with plans to roll out across all facilities
+                zero-liquid-discharge technology at our San Francisco fabrication yard with plans to roll out across all facilities
                 by 2028.
               </p>
             </motion.div>

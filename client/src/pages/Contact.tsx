@@ -129,7 +129,7 @@ export default function Contact() {
                 <div className="mt-10">
                   <h3 className="text-white font-semibold mb-4">Global Offices</h3>
                   <div className="grid grid-cols-2 gap-3">
-                    {["San Francisco, CA", "Houston, TX", "Singapore", "Rotterdam, NL"].map((office) => (
+                    {["San Francisco, CA", "Houston, TX", "Rotterdam, NL"].map((office) => (
                       <div key={office} className="bg-[#0f1d33] border border-white/5 rounded-md p-3">
                         <div className="text-white text-sm font-medium">{office}</div>
                       </div>
