@@ -44,21 +44,8 @@ const MILESTONES = [
   { year: "2024", title: "Net-Zero Commitment", description: "Announced comprehensive net-zero strategy targeting zero operational emissions by 2040, backed by $200M R&D investment." },
 ];
 
-const BOARD_MEMBERS = [
-  { name: "Catherine Whitfield", title: "Chairperson of the Board", initials: "CW", bio: "Former CEO of Atlantic Energy Group with 30+ years of leadership in the global energy sector. Appointed Chair in 2019." },
-  { name: "Dr. Raymond Liu", title: "Independent Director", initials: "RL", bio: "Distinguished academic and former Deputy Secretary of Energy. Brings deep expertise in energy policy and international regulation." },
-  { name: "Isabelle Moreau", title: "Independent Director", initials: "IM", bio: "Senior Partner at Moreau Capital Partners. Extensive experience in corporate finance, M&A, and ESG-linked investment strategies." },
-  { name: "Chief Adm. (Ret.) Thomas Kessler", title: "Independent Director", initials: "TK", bio: "Retired Chief Admiral with decades of maritime operations leadership. Advisor on safety, risk management, and maritime security." },
-  { name: "Priya Agarwal", title: "Independent Director", initials: "PA", bio: "Global technology executive and board member at multiple Fortune 500 companies. Expert in digital transformation and AI strategy." },
-];
-
 const LEADER_BIOS: Record<string, string> = {
-  JH: "James leads Keystone's global strategy and operations with over 25 years of experience in the offshore energy industry. Under his leadership, the company has expanded into floating wind and digital services while maintaining industry-leading safety performance.",
-  SC: "Sarah oversees all financial operations, investor relations, and capital strategy. She brings 20 years of experience in energy sector finance, having previously served as CFO of Pacific Maritime Holdings.",
-  MO: "Marcus is responsible for the company's worldwide operations across 3 countries. His expertise in operational excellence and logistics has driven record uptime and efficiency gains across the fleet.",
-  ER: "Elena spearheads technology innovation, R&D, and digital transformation initiatives. She led the development of Keystone's proprietary AI monitoring platform and holds 12 patents in offshore engineering.",
-  DN: "David leads Keystone's engineering teams across all business lines, overseeing design, construction, and commissioning of FPSO and floating wind assets. He is a recognized authority in deepwater structural engineering.",
-  AB: "Anna drives the company's sustainability agenda, including the net-zero roadmap, environmental compliance, and ESG reporting. She previously led sustainability initiatives for a major Scandinavian energy company.",
+  DA: "Dr. Anderson leads Keystone's global strategy and operations with over 25 years of experience in the offshore energy industry. Under his leadership, the company has expanded into floating wind and digital services while maintaining industry-leading safety performance.",
 };
 
 const GLOBAL_OFFICES = [
@@ -403,7 +390,7 @@ export default function WhoWeAre() {
             </p>
           </motion.div>
 
-          <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6 mb-20">
+          <div className="grid grid-cols-1 max-w-lg gap-6 mb-20">
             {LEADERSHIP.map((leader, i) => (
               <motion.div
                 key={leader.name}
@@ -429,41 +416,6 @@ export default function WhoWeAre() {
               </motion.div>
             ))}
           </div>
-
-          {/* Board of Directors */}
-          <motion.div {...fadeUp} className="mb-14">
-            <h3 className="text-2xl font-bold text-white mb-4">Board of Directors</h3>
-            <p className="text-white/60 max-w-3xl leading-relaxed">
-              Our Board provides independent oversight and strategic guidance, bringing diverse expertise from energy, finance, technology, government, and maritime sectors.
-            </p>
-          </motion.div>
-
-          <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6">
-            {BOARD_MEMBERS.map((member, i) => (
-              <motion.div
-                key={member.name}
-                initial={{ opacity: 0, y: 20 }}
-                whileInView={{ opacity: 1, y: 0 }}
-                viewport={{ once: true }}
-                transition={{ delay: i * 0.08, duration: 0.4 }}
-                className="bg-[#0f1d33]/60 border border-white/5 rounded-md p-6"
-                data-testid={`card-board-${member.initials}`}
-              >
-                <div className="flex items-center gap-4 mb-4">
-                  <Avatar className="w-12 h-12">
-                    <AvatarFallback className="bg-gradient-to-br from-white/5 to-white/10 text-white/60 text-sm font-semibold">
-                      {member.initials}
-                    </AvatarFallback>
-                  </Avatar>
-                  <div>
-                    <h4 className="text-white font-semibold text-sm" data-testid={`text-board-${member.initials}`}>{member.name}</h4>
-                    <p className="text-xs text-cyan-400/60">{member.title}</p>
-                  </div>
-                </div>
-                <p className="text-xs text-white/40 leading-relaxed">{member.bio}</p>
-              </motion.div>
-            ))}
-          </div>
         </div>
       </section>
 
@@ -478,7 +430,7 @@ export default function WhoWeAre() {
                 Strong corporate governance is the foundation upon which {COMPANY.shortName} builds long-term value for all stakeholders. We maintain the highest standards of transparency, accountability, and ethical conduct across every level of the organization and every geography in which we operate.
               </p>
               <p className="text-white/60 leading-relaxed mb-6">
-                Our governance framework is designed to ensure responsible decision-making, effective risk management, and compliance with all applicable laws and regulations. The Board of Directors, through its specialized committees, provides rigorous oversight of management's strategic and operational decisions.
+                Our governance framework is designed to ensure responsible decision-making, effective risk management, and compliance with all applicable laws and regulations. Through specialized committees, leadership provides rigorous oversight of strategic and operational decisions.
               </p>
               <p className="text-white/60 leading-relaxed mb-6">
                 We are guided by comprehensive policies covering anti-bribery and corruption, conflicts of interest, insider trading, data privacy, human rights, and whistleblower protections. These policies are regularly reviewed, updated, and communicated to ensure they reflect evolving regulatory landscapes and industry best practices.

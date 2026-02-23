@@ -136,12 +136,7 @@ export const SERVICES = [
 ];
 
 export const LEADERSHIP = [
-  { name: "James Hartwell", title: "Chief Executive Officer", initials: "JH" },
-  { name: "Sarah Chen", title: "Chief Financial Officer", initials: "SC" },
-  { name: "Marcus Okonkwo", title: "Chief Operating Officer", initials: "MO" },
-  { name: "Elena Rodriguez", title: "Chief Technology Officer", initials: "ER" },
-  { name: "David Nakamura", title: "VP of Engineering", initials: "DN" },
-  { name: "Anna Bergström", title: "VP of Sustainability", initials: "AB" },
+  { name: "Dr. Anderson", title: "Chief Executive Officer", initials: "DA" },
 ];
 
 export const NEWS_ITEMS = [

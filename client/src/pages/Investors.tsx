@@ -65,7 +65,7 @@ const PRESS_RELEASES = [
     title: "Keystone Offshore Declares Special Dividend of $0.50 Per Share",
     date: "December 20, 2025",
     category: "Dividend",
-    excerpt: "The Board of Directors has approved a special dividend of $0.50 per share in addition to the regular quarterly dividend, reflecting strong free cash flow generation.",
+    excerpt: "Leadership has approved a special dividend of $0.50 per share in addition to the regular quarterly dividend, reflecting strong free cash flow generation.",
   },
   {
     id: 7,
@@ -121,7 +121,7 @@ const ANALYST_COVERAGE = [
   { bank: "Morgan Stanley", analyst: "Jessica Liu", rating: "Overweight", target: "$54.00" },
   { bank: "JP Morgan", analyst: "Robert Andersson", rating: "Buy", target: "$55.50" },
   { bank: "Barclays", analyst: "Sophie Dubois", rating: "Overweight", target: "$53.00" },
-  { bank: "Citi", analyst: "David Nakamura", rating: "Buy", target: "$52.00" },
+  { bank: "Citi", analyst: "David Chen", rating: "Buy", target: "$52.00" },
   { bank: "UBS", analyst: "Henrik Larsen", rating: "Neutral", target: "$49.00" },
   { bank: "Deutsche Bank", analyst: "Maria Gonzalez", rating: "Buy", target: "$55.00" },
   { bank: "HSBC", analyst: "James Whitfield", rating: "Buy", target: "$54.50" },
@@ -682,123 +682,6 @@ export default function Investors() {
         </div>
       </section>
 
-      <section id="contact" className="py-20 bg-[#040c18]">
-        <div className="max-w-7xl mx-auto px-4 lg:px-6">
-          <motion.div initial={{ opacity: 0, y: 20 }} whileInView={{ opacity: 1, y: 0 }} viewport={{ once: true }} className="mb-12">
-            <div className="text-cyan-400 text-sm font-medium tracking-[0.15em] uppercase mb-3">Get in Touch</div>
-            <h2 className="text-3xl lg:text-4xl font-bold text-white">Contact IR Team</h2>
-          </motion.div>
-
-          <div className="grid grid-cols-1 lg:grid-cols-3 gap-8">
-            <motion.div initial={{ opacity: 0, y: 20 }} whileInView={{ opacity: 1, y: 0 }} viewport={{ once: true }}>
-              <div className="bg-[#0f1d33] border border-white/5 rounded-md p-6 h-full">
-                <div className="w-12 h-12 rounded-md bg-cyan-500/10 flex items-center justify-center mb-4">
-                  <Users className="w-6 h-6 text-cyan-400" />
-                </div>
-                <h3 className="text-white font-semibold mb-4">Investor Relations Team</h3>
-                <div className="space-y-4">
-                  <div>
-                    <div className="text-white text-sm font-medium">Sarah Chen</div>
-                    <div className="text-white/50 text-xs">Chief Financial Officer</div>
-                  </div>
-                  <div>
-                    <div className="text-white text-sm font-medium">Thomas Park</div>
-                    <div className="text-white/50 text-xs">Vice President, Investor Relations</div>
-                  </div>
-                  <div>
-                    <div className="text-white text-sm font-medium">Rachel Morrison</div>
-                    <div className="text-white/50 text-xs">Director, Investor Relations</div>
-                  </div>
-                </div>
-                <div className="border-t border-white/5 mt-6 pt-6 space-y-3">
-                  <div className="flex items-center gap-3">
-                    <Mail className="w-4 h-4 text-cyan-400/70" />
-                    <a href={`mailto:${COMPANY.email}`} className="text-white/70 text-sm hover:text-white transition-colors" data-testid="link-ir-email">
-                      {COMPANY.email}
-                    </a>
-                  </div>
-                  <div className="flex items-center gap-3">
-                    <Phone className="w-4 h-4 text-cyan-400/70" />
-                    <a href={`tel:${COMPANY.phoneRaw}`} className="text-white/70 text-sm hover:text-white transition-colors" data-testid="link-ir-phone">
-                      {COMPANY.phone}
-                    </a>
-                  </div>
-                  <div className="flex items-center gap-3">
-                    <Building2 className="w-4 h-4 text-cyan-400/70" />
-                    <span className="text-white/70 text-sm">{COMPANY.fullAddress}</span>
-                  </div>
-                </div>
-              </div>
-            </motion.div>
-
-            <motion.div initial={{ opacity: 0, y: 20 }} whileInView={{ opacity: 1, y: 0 }} viewport={{ once: true }} transition={{ delay: 0.1 }}>
-              <div className="bg-[#0f1d33] border border-white/5 rounded-md p-6 h-full">
-                <div className="w-12 h-12 rounded-md bg-cyan-500/10 flex items-center justify-center mb-4">
-                  <Globe className="w-6 h-6 text-cyan-400" />
-                </div>
-                <h3 className="text-white font-semibold mb-4">Quick Links</h3>
-                <div className="space-y-3">
-                  {[
-                    { label: "Annual Report 2025", href: "#" },
-                    { label: "Corporate Governance", href: "/who-we-are#governance" },
-                    { label: "Sustainability Report", href: "/sustainability" },
-                    { label: "SEC Filings (EDGAR)", href: "#" },
-                    { label: "Board of Directors", href: "/who-we-are#leadership" },
-                    { label: "Articles of Association", href: "#" },
-                    { label: "Dividend History", href: "#" },
-                    { label: "Stock Information", href: "#shares" },
-                  ].map((link, i) => (
-                    <a
-                      key={link.label}
-                      href={link.href}
-                      className="flex items-center gap-2 text-white/60 text-sm hover:text-cyan-400 transition-colors"
-                      data-testid={`link-quick-${link.label.toLowerCase().replace(/\s+/g, "-")}`}
-                    >
-                      <ChevronRight className="w-3 h-3" />
-                      {link.label}
-                    </a>
-                  ))}
-                </div>
-              </div>
-            </motion.div>
-
-            <motion.div initial={{ opacity: 0, y: 20 }} whileInView={{ opacity: 1, y: 0 }} viewport={{ once: true }} transition={{ delay: 0.2 }}>
-              <div className="bg-[#0f1d33] border border-white/5 rounded-md p-6 h-full flex flex-col">
-                <div className="w-12 h-12 rounded-md bg-cyan-500/10 flex items-center justify-center mb-4">
-                  <Mail className="w-6 h-6 text-cyan-400" />
-                </div>
-                <h3 className="text-white font-semibold mb-2">Subscribe to IR Updates</h3>
-                <p className="text-sm text-white/50 mb-6">
-                  Receive press releases, financial reports, and investor communications directly to your inbox.
-                </p>
-                <div className="space-y-3 mt-auto">
-                  <input
-                    type="email"
-                    placeholder="Enter your email address"
-                    className="w-full px-4 py-3 bg-[#040c18] border border-white/10 rounded-md text-white text-sm placeholder:text-white/30 focus:outline-none focus:border-cyan-400/50 transition-colors"
-                    data-testid="input-ir-email-subscribe"
-                  />
-                  <input
-                    type="text"
-                    placeholder="Company / Organization"
-                    className="w-full px-4 py-3 bg-[#040c18] border border-white/10 rounded-md text-white text-sm placeholder:text-white/30 focus:outline-none focus:border-cyan-400/50 transition-colors"
-                    data-testid="input-ir-company"
-                  />
-                  <Link href="/contact">
-                    <span className="inline-flex items-center gap-2 px-6 py-3 bg-gradient-to-r from-cyan-500 to-blue-600 text-white font-medium rounded-md transition-all cursor-pointer w-full justify-center" data-testid="button-ir-subscribe">
-                      Subscribe to Mailing List
-                      <ArrowRight className="w-4 h-4" />
-                    </span>
-                  </Link>
-                  <p className="text-white/30 text-xs">
-                    By subscribing, you agree to receive investor relations communications from {COMPANY.shortName}.
-                  </p>
-                </div>
-              </div>
-            </motion.div>
-          </div>
-        </div>
-      </section>
     </div>
   );
 }

@@ -84,7 +84,7 @@ const MEDIA_OUTLETS = [
   { name: "Upstream Online", description: "Detailed profile on next-generation FPSO vessel capabilities" },
   { name: "Offshore Engineer", description: "Technical feature on AI-powered digital twin platform deployment" },
   { name: "Financial Times", description: "Quarterly earnings coverage and industry outlook commentary" },
-  { name: "Energy Voice", description: "Interview with CEO James Hartwell on energy transition roadmap" },
+  { name: "Energy Voice", description: "Interview with CEO Dr. Anderson on energy transition roadmap" },
 ];
 
 export default function Newsroom() {
