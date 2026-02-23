@@ -405,7 +405,7 @@ export default function Sustainability() {
               </p>
               <p className="text-white/70 leading-relaxed mb-6">
                 Our flagship STEM education initiative, "Ocean Futures," has reached over 25,000 students across
-                12 countries since its launch in 2019. The program provides hands-on marine science and engineering
+                3 countries since its launch in 2019. The program provides hands-on marine science and engineering
                 workshops in schools near our operations, equipment grants to local educational institutions, and
                 university scholarships for students pursuing careers in ocean engineering, renewable energy, and
                 environmental science. In 2025, we awarded 85 full scholarships valued at a combined $3.2 million.
@@ -433,7 +433,7 @@ export default function Sustainability() {
               </div>
               <div className="space-y-4">
                 {[
-                  { icon: GraduationCap, title: "Ocean Futures STEM Program", desc: "25,000+ students reached across 12 countries with hands-on marine science and engineering education workshops." },
+                  { icon: GraduationCap, title: "Ocean Futures STEM Program", desc: "25,000+ students reached across 3 countries with hands-on marine science and engineering education workshops." },
                   { icon: Building, title: "Local Employment", desc: "70% minimum local content requirement in all operating regions, with 3,500+ local workers in fabrication yards." },
                   { icon: Handshake, title: "Indigenous Partnerships", desc: "FPIC-guided partnerships supporting 40+ Indigenous enterprises through dedicated business development funding." },
                   { icon: Landmark, title: "Community Healthcare", desc: "Mobile health clinics and clean water projects benefiting 15,000+ people in remote coastal communities annually." },

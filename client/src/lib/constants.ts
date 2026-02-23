@@ -9,9 +9,9 @@ export const COMPANY = {
   email: "support@keystoneoffshoreinc.com",
   ceoEmail: "ceo_anderson@offshorekeystone.com",
   founded: "1997",
-  employees: "7,500+",
+  employees: "22+",
   vessels: "15",
-  countries: "12",
+  countries: "3",
 };
 
 export const NAV_ITEMS = [

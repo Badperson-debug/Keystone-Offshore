@@ -11,7 +11,7 @@ export default function Footer() {
             <div>
               <Globe className="w-6 h-6 text-cyan-400 mx-auto mb-3" />
               <h4 className="text-white font-semibold text-sm mb-1">Global Operations</h4>
-              <p className="text-xs leading-relaxed">Operating across 12 countries with regional offices in Houston and San Francisco.</p>
+              <p className="text-xs leading-relaxed">Operating across 3 countries with regional offices in Houston and San Francisco.</p>
             </div>
             <div>
               <Anchor className="w-6 h-6 text-cyan-400 mx-auto mb-3" />

@@ -55,7 +55,7 @@ const BOARD_MEMBERS = [
 const LEADER_BIOS: Record<string, string> = {
   JH: "James leads Keystone's global strategy and operations with over 25 years of experience in the offshore energy industry. Under his leadership, the company has expanded into floating wind and digital services while maintaining industry-leading safety performance.",
   SC: "Sarah oversees all financial operations, investor relations, and capital strategy. She brings 20 years of experience in energy sector finance, having previously served as CFO of Pacific Maritime Holdings.",
-  MO: "Marcus is responsible for the company's worldwide operations across 12 countries. His expertise in operational excellence and logistics has driven record uptime and efficiency gains across the fleet.",
+  MO: "Marcus is responsible for the company's worldwide operations across 3 countries. His expertise in operational excellence and logistics has driven record uptime and efficiency gains across the fleet.",
   ER: "Elena spearheads technology innovation, R&D, and digital transformation initiatives. She led the development of Keystone's proprietary AI monitoring platform and holds 12 patents in offshore engineering.",
   DN: "David leads Keystone's engineering teams across all business lines, overseeing design, construction, and commissioning of FPSO and floating wind assets. He is a recognized authority in deepwater structural engineering.",
   AB: "Anna drives the company's sustainability agenda, including the net-zero roadmap, environmental compliance, and ESG reporting. She previously led sustainability initiatives for a major Scandinavian energy company.",

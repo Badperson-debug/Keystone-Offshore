@@ -356,7 +356,7 @@ function WhyKeystoneOffshore() {
       icon: Globe,
       title: "Global Expertise",
       description:
-        "Operations across 12 countries with local knowledge and global standards. Our international presence ensures we deliver world-class solutions wherever our clients need us.",
+        "Operations across 3 countries with local knowledge and global standards. Our international presence ensures we deliver world-class solutions wherever our clients need us.",
     },
     {
       icon: Lightbulb,
@@ -386,7 +386,7 @@ function WhyKeystoneOffshore() {
       icon: Users,
       title: "Expert Workforce",
       description:
-        "7,500+ skilled professionals with deep offshore expertise. Our people are our greatest asset, driving innovation and operational excellence across every project.",
+        "22+ skilled professionals with deep offshore expertise. Our people are our greatest asset, driving innovation and operational excellence across every project.",
     },
   ];
 
