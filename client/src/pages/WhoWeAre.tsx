@@ -36,7 +36,7 @@ const fadeUp = {
 
 const MILESTONES = [
   { year: "1997", title: "Founded in Houston", description: "Keystone Offshore established as a specialized deepwater engineering consultancy with a team of 12 engineers." },
-  { year: "2002", title: "First FPSO Contract", description: "Awarded first major FPSO engineering contract for a West Africa deepwater field, marking the company's entry into floating production." },
+  { year: "2002", title: "First FPSO Contract", description: "Awarded first major FPSO engineering contract for a Gulf of Mexico deepwater field, marking the company's entry into floating production." },
   { year: "2007", title: "West Coast Expansion", description: "Opened engineering and operations center in San Francisco, expanding the company's footprint to serve the Pacific Rim and emerging renewable energy markets." },
   { year: "2012", title: "Fleet Milestone", description: "Surpassed 10 FPSO vessels in operation worldwide, establishing Keystone as a top-tier floating production operator." },
   { year: "2018", title: "Digital Transformation", description: "Launched proprietary AI-powered digital monitoring platform, revolutionizing predictive maintenance across the entire fleet." },

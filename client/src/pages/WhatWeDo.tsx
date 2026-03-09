@@ -34,7 +34,7 @@ const SERVICE_DETAILS: Record<
     extendedDescription: [
       "Keystone Offshore is a world leader in the design, construction, installation, and operation of Floating Production Storage and Offloading (FPSO) vessels. Our vertically integrated approach spans the entire lifecycle, from initial concept selection and front-end engineering through detailed design, procurement, fabrication, integration, commissioning, and long-term operations and maintenance.",
       "Our proprietary modular construction methodology allows us to execute parallel workstreams across multiple yards, significantly compressing project schedules while maintaining rigorous quality control. Each FPSO is custom-engineered for its specific field conditions, incorporating the latest process technologies, topsides configurations, and hull designs optimized for local metocean environments.",
-      "With a fleet of 15+ FPSOs operating across West Africa, Southeast Asia, and the Americas, we have accumulated an unmatched operational track record. Our dedicated operations teams work around the clock to maintain our industry-leading 98.7% uptime, supported by our proprietary digital monitoring and predictive maintenance platform.",
+      "With a fleet of 15+ FPSOs operating across Southeast Asia, the Americas, and the North Sea, we have accumulated an unmatched operational track record. Our dedicated operations teams work around the clock to maintain our industry-leading 98.7% uptime, supported by our proprietary digital monitoring and predictive maintenance platform.",
     ],
     capabilities: [
       "Newbuild and converted FPSO design and engineering",
@@ -50,7 +50,7 @@ const SERVICE_DETAILS: Record<
     projects: [
       { name: "FPSO Pacific Horizon", detail: "2.1B contract, Gulf of Mexico deepwater, 180,000 bpd capacity" },
       { name: "FPSO Seaventure", detail: "Pre-salt development, Santos Basin, Brazil, 150,000 bpd" },
-      { name: "FPSO Westwind", detail: "West Africa deepwater conversion, 120,000 bpd, delivered on schedule" },
+      { name: "FPSO Northstar", detail: "North Sea deepwater conversion, 120,000 bpd, delivered on schedule" },
     ],
   },
   wind: {
@@ -144,7 +144,7 @@ const SERVICE_DETAILS: Record<
       "Tanker mooring and offtake operations",
     ],
     projects: [
-      { name: "West Africa CALM Program", detail: "20+ CALM buoys deployed across 6 countries" },
+      { name: "Gulf of Mexico CALM Program", detail: "20+ CALM buoys deployed across deepwater fields" },
       { name: "Arctic-Class TLU", detail: "Ice-reinforced tower loading unit for extreme conditions" },
       { name: "LNG Transfer Innovation", detail: "Novel cryogenic hose system for offshore LNG transfer" },
     ],

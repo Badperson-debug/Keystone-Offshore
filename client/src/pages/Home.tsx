@@ -517,11 +517,6 @@ function GlobalOperations() {
       projects: "3 Active Projects",
     },
     {
-      name: "West Africa",
-      description: "Long-standing operations across Nigeria, Angola, and Ghana, supporting critical energy infrastructure development.",
-      projects: "4 Active Projects",
-    },
-    {
       name: "Southeast Asia",
       description: "Regional hub in San Francisco with world-class engineering facilities supporting Pacific Rim operations and offshore wind development.",
       projects: "6 Active Projects",
